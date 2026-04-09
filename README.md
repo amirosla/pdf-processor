@@ -114,11 +114,12 @@ docker run --rm \
 
 - Python ≥ 3.14
 - pip
+- Docker (for container builds)
 
 ### Setup
 
 ```bash
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements-dev.txt
 ```
@@ -141,7 +142,7 @@ pytest --cov=pdf_processor --cov-report=term-missing
 export OPERATION=merge
 export INPUT_FILES=/tmp/a.pdf,/tmp/b.pdf
 export OUTPUT_PATH=/tmp/merged.pdf
-python -m pdf_processor
+python3 -m pdf_processor
 ```
 
 ---
